@@ -19,7 +19,10 @@ Public handbook: https://luzuokun.github.io/ai-drug-discovery-lab/
 | **Zenodo record** | BRAF/EGFR generated libraries, PoseBusters per-molecule tables, TL corpora and samples, RL trajectories, docking scores, figure/table source CSVs, SHA256 manifests, software version snapshot |
 
 - GitHub: https://github.com/Luzuokun/pose-gated-cascade
-- Zenodo DOI: `https://doi.org/10.5281/zenodo.XXXXXXX` *(add after deposit)*
+- Zenodo (this version): https://doi.org/10.5281/zenodo.24913687
+- Zenodo (all versions): https://doi.org/10.5281/zenodo.24913686
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24913687.svg)](https://doi.org/10.5281/zenodo.24913687)
 
 ## What this deposit supports
 
