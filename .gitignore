@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.prior
+reinvent.prior*
+crossdocked*.ckpt
+*.sdf
+*.pdbqt
+# keep small example fixtures if added later under tests/fixtures/
+!tests/fixtures/**/*.sdf
+*.csv
+!docs/**/*.csv
+# large local data mirrors
+data/
+zenodo/
+*.tar.gz
+*.zip

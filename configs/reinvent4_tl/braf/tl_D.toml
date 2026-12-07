@@ -1,0 +1,24 @@
+# REINVENT4 transfer learning - pose-gated cascade study (3OG7 / BRAF)
+# arm D : PoseBusters-gated corpus (266 mols)
+# Identical hyperparameters and seed across arms D and C.
+
+run_type = "transfer_learning"
+device = "cuda:0"
+seed = 42
+tb_logdir = "/home/luzuokun/aidrug/cascade-phaseA/tl/D/tb_TL"
+json_out_config = "/home/luzuokun/aidrug/cascade-phaseA/tl/D/tl_D_config.json"
+
+[parameters]
+input_model_file = "/home/luzuokun/Downloads/reinvent.prior"
+smiles_file = "/home/luzuokun/aidrug/cascade-phaseA/tl/D_train.smi"
+validation_smiles_file = "/home/luzuokun/aidrug/cascade-phaseA/tl/D_valid.smi"
+output_model_file = "/home/luzuokun/aidrug/cascade-phaseA/tl/D/tl_D.model"
+
+num_epochs = 30
+save_every_n_epochs = 1       # checkpoint每个 epoch，便于按验证 NLL 选最优(早停)
+batch_size = 32
+sample_batch_size = 128
+num_refs = 0
+standardize_smiles = true
+randomize_smiles = true
+shuffle_each_epoch = true

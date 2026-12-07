@@ -1,0 +1,28 @@
+[[component]]
+[component.ExternalProcess]
+[[component.ExternalProcess.endpoint]]
+name = "Vina docking"
+weight = 0.55
+params.executable = "/home/luzuokun/miniforge3/envs/apo2mol/bin/python"
+params.args = "/home/luzuokun/aidrug/cascade-phaseA-egfr/rl/vina_oracle.py"
+params.property = "vina_score"
+transform.type = "reverse_sigmoid"
+transform.high = -5.0
+transform.low = -12.0
+transform.k = 0.4
+
+[[component]]
+[component.QED]
+[[component.QED.endpoint]]
+name = "QED"
+weight = 0.25
+
+[[component]]
+[component.SAScore]
+[[component.SAScore.endpoint]]
+name = "SA Score"
+weight = 0.20
+transform.type = "reverse_sigmoid"
+transform.high = 6.0
+transform.low = 2.0
+transform.k = 0.5

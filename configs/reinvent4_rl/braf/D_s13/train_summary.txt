@@ -1,0 +1,5 @@
+step=1 mean_score=0.3819 n=24
+step=20 mean_score=0.3132 n=24
+step=40 mean_score=0.4218 n=24
+step=60 mean_score=0.4577 n=24
+step=80 mean_score=0.4992 n=24

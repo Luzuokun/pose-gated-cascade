@@ -1,0 +1,9 @@
+# BRAF 3OG7 AutoDock Vina box (from SI software/hardware notes and dock_smiles_pilot.py)
+center_x = 1.87
+center_y = -2.64
+center_z = -19.92
+size_x = 22.0
+size_y = 22.0
+size_z = 22.0
+exhaustiveness_enrich200 = 4
+poses = 1

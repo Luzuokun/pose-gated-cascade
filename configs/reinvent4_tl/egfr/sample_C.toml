@@ -1,0 +1,10 @@
+run_type = "sampling"
+device = "cuda:0"
+json_out_config = "/home/luzuokun/aidrug/cascade-phaseA-egfr/tl/C/sample_C_config.json"
+
+[parameters]
+model_file = "/home/luzuokun/aidrug/cascade-phaseA-egfr/tl/C/tl_C.model.27.chkpt"
+output_file = "/home/luzuokun/aidrug/cascade-phaseA-egfr/tl/C/sample_C_1000.csv"
+num_smiles = 1000
+unique_molecules = false
+randomize_smiles = true

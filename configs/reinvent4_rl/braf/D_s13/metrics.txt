@@ -1,0 +1,8 @@
+arm=RL_D_s13
+sampled=1000 valid=944 validity=0.944
+unique=944 uniqueness=1.000
+novel=944 novelty(vs train corpus, of unique)=1.000
+MW: mean=372.55 sd=100.55
+logP: mean=3.06 sd=1.69
+QED: mean=0.61 sd=0.20
+SA: mean=3.20 sd=0.88

@@ -1,0 +1,11 @@
+run_type = "sampling"
+device = "cuda:0"
+seed = 7
+json_out_config = "/home/luzuokun/aidrug/cascade-phaseA/tl/D_s7/sample_config.json"
+
+[parameters]
+model_file = "/home/luzuokun/aidrug/cascade-phaseA/tl/D_s7/tl_D.model.29.chkpt"
+output_file = "/home/luzuokun/aidrug/cascade-phaseA/tl/D_s7/sample_1000.csv"
+num_smiles = 1000
+unique_molecules = false
+randomize_smiles = false

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "pose-gated-cascade: code and analysis for pose-quality gating of DiffSBDD libraries before REINVENT4 transfer learning"
+message: "If you use this software or the companion Zenodo data, please cite the PeerJ article (when available) and this repository / Zenodo record."
+type: software
+authors:
+  - family-names: Lu
+    given-names: Zuokun
+    orcid: "https://orcid.org/0000-0002-4340-0376"
+    email: luzuokun@xcu.edu.cn
+    affiliation: "Department of Food and Pharmacy, Xuchang University"
+license: MIT
+repository-code: "https://github.com/Luzuokun/pose-gated-cascade"
+# url: "https://doi.org/10.5281/zenodo.XXXXXXX"  # add after Zenodo deposit
+keywords:
+  - pose gating
+  - PoseBusters
+  - DiffSBDD
+  - REINVENT
+  - chemical language models
+  - BRAF
+  - EGFR
+abstract: >
+  Analysis scripts, docking helpers, plotting code, and configuration stubs
+  for a pose-gated DiffSBDD → PoseBusters → REINVENT4 cascade evaluated on
+  BRAF (PDB 3OG7) and EGFR (PDB 4WKQ). Large numerical archives are deposited
+  separately on Zenodo.

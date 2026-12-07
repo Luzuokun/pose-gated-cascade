@@ -1,0 +1,6 @@
+# Manuscript/plot rebuild only (from PeerJ pack requirements.txt).
+# NOT the experiment stack.
+matplotlib>=3.11
+pandas>=2.2
+numpy>=2.0
+python-docx>=1.1

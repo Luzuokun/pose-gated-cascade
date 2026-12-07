@@ -1,0 +1,9 @@
+Collected: 2026-12-07T11:18:20+08:00
+vina (apo2mol): AutoDock Vina b87c493-mod 
+RDKit (apo2mol): 2022.09.5
+RDKit (diffsbdd): 2026.09.1
+PoseBusters (diffsbdd): 0.6.5
+REINVENT (reinvent4): 4.8.24
+RDKit (reinvent4): 2026.03.3
+torch (reinvent4): 2.12.0+cu126
+torch (diffsbdd): 2.0.1+cu118
